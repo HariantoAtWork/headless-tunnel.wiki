@@ -3,9 +3,9 @@ Shared **WebSocket reverse-tunnel broker**: a local app registers outbound; remo
 | Page | Topic |
 | --- | --- |
 | [[Architecture]] | Faces, data flow, Tailscale vs public edge |
-| [[WebSocket-Protocol|WebSocket protocol]] | Message types and client duties |
+| [[WebSocket-Protocol]] | Message types and client duties |
 | [[Deploy]] | Docker, env, dns01-proxy, `PUBLIC_BASE_URL` |
-| [[With-markdown-to-cv|With markdown-to-cv]] | Save as PDF / Test PDF wiring |
+| [[With-markdown-to-cv]] | Save as PDF / Test PDF wiring |
 | [[Troubleshooting]] | Common failures |
 
 ## One-sentence mental model
